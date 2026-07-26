@@ -1,0 +1,6 @@
+{
+  "name": "Zoning & Circulation Simulator",
+  "description": "An interactive 2D residential interior zoning and circulation path simulator that analyzes privacy, noise interference, and flow efficiency in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
